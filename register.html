@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="others">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>registration page</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="register-body">
+    <header>
+      <div id="flex-header">
+        <div id="colour1"></div>
+        <div id="flex-colours">
+          <div id="colour2"></div>
+          <div id="colour3"></div>
+        </div>
+      </div>
+      <div id="register-box">
+        <div id="register">
+          <h1>Register</h1>
+          <button class="register-button facebook">
+            Sign up with Facebook
+          </button>
+          <button class="register-button google">Sign up with Google</button>
+          <button class="register-button apple">Sign up with Apple</button>
+          <form action="issue.html" method="post" class="signup-form">
+            <h3>Create your Account</h3>
+            <input
+              class="short-button1"
+              type="text"
+              placeholder="First Name"
+              required
+            />
+            <input
+              class="short-button"
+              type="text"
+              placeholder="Surname"
+              required
+            />
+            <br />
+            <input
+              class="long-button"
+              type="tel"
+              placeholder="Mobile Phone (optional)"
+            />
+            <br />
+            <input
+              class="long-button"
+              type="email"
+              placeholder="Email Address"
+              required
+            />
+            <br />
+            <input
+              class="long-button"
+              type="password"
+              placeholder="Password"
+              required
+            />
+            <br />
+
+            <button type="submit" class="signupbtn register-button">Create Account</button>
+          </form>
+          <p>Already have an account? <a href="login.html">Login</a></p>
+
+          <div></div>
+        </div>
+      </div>
+    </header>
+  </body>
+</html>

@@ -1,0 +1,359 @@
+html {
+  background-color: #faf3eb;
+}
+
+.others {
+  background-color: #f7e9da;
+}
+body {
+  margin: 0;
+}
+
+#flex-header {
+  display: flex;
+  height: 100px;
+}
+
+#welcome {
+    margin-top: 350px;
+    margin-left: 160px;
+}
+
+#flex-header2 {
+  display: flex;
+  height: 70px;
+}
+
+#colour1 {
+  background-color: #ffa757;
+  width: 60%;
+  height: 100%;
+}
+#flex-colours {
+  display: flex;
+  flex-direction: column;
+  background-color: red;
+  width: 40%;
+}
+
+#colour2 {
+  background-color: #7c39ba;
+  width: 100%;
+  height: 50px;
+}
+
+#colour3 {
+  background-color: #ba3979;
+  width: 100%;
+  height: 50px;
+}
+
+#colour4 {
+  background-color: #ba3979;
+  width: 70%;
+  height: 50px;
+}
+
+#colour5 {
+  background-color: #39ba39;
+  width: 100%;
+  height: 50px;
+}
+
+h1 {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: medium;
+  font-size: 70px;
+}
+
+h2 {
+  font-family: "Montserrat";
+  font-weight: 300;
+  font-style: small;
+  font-size: 30px;
+}
+
+h3 {
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-style: bold;
+  font-size: 30px;
+}
+
+.header-flex #welcome {
+  margin: 170px;
+  margin-bottom: 0;
+}
+
+#report-welcome {
+  margin-left: 180px;
+  margin-top: 25px;
+}
+
+#button-div {
+  margin-left: 160px;
+  margin-top: 50px;
+}
+
+#button1 {
+  background-color: #dcf42c;
+  font-family: "Montserrat";
+  border-radius: 100px;
+  width: 320px;
+  height: 50px;
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  font-style: semibold;
+}
+
+#button2 {
+  margin-left: 50px;
+  font-size: 20px;
+  font-style: semibold;
+  font-weight: 600;
+  background-color: #ffa757;
+  font-family: "Montserrat";
+  border-radius: 100px;
+  border: none;
+  padding: 10px;
+  height: 50px;
+  width: 320px;
+}
+
+#button1:hover {
+  background-color: rgba(206, 223, 80, 0.644);
+}
+
+#button2:hover {
+  background-color: #ffa857b2;
+}
+
+#register-box {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+#register {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding-left: 70px;
+  padding-right: 70px;
+  /* justify-content: center; */
+  box-shadow: -5px 5px 10px rgba(0, 0, 0, 0.3);
+  width: 540px;
+  background-color: #faf3eb;
+  height: 750px;
+  /* border-radius: 100px; */
+}
+
+#register h1 {
+  font-size: 50px;
+  margin-top: 80;
+}
+
+.register-button {
+  padding: 12.5px 14px 12.5px 14px;
+  width: 400px;
+  align-items: center;
+  align-self: center;
+  margin-bottom: 10px;
+  font-size: 17px;
+
+  border-radius: 28px;
+}
+
+.facebook {
+  background-color: #3a63ed;
+  color: white;
+  border: none;
+}
+
+.google {
+  color: #281d1b;
+  border-color: #6e504933;
+  border-width: 0.5px;
+}
+
+.apple {
+  background-color: #d9d9d9;
+  border: none;
+}
+
+input {
+  background-color: #7e342517;
+  color: #2e18149e;
+  border: none;
+  padding: 14px 14px 14px 14px;
+  margin-bottom: 15px;
+  border-radius: 16px;
+}
+
+.signupbtn {
+  background-color: #ffa757;
+  border: none;
+  margin-bottom: 0;
+}
+
+.long-button {
+  width: 372px;
+}
+
+p {
+  color: gray;
+  font-family: "Montserrat";
+  font-weight: 300;
+  font-style: small;
+  font-size: 13px;
+}
+
+#register2 {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding-left: 70px;
+  padding-right: 70px;
+  /* justify-content: center; */
+  box-shadow: -5px 5px 10px rgba(0, 0, 0, 0.3);
+  width: 540px;
+  background-color: #faf3eb;
+  height: 700px;
+  /* border-radius: 100px; */
+}
+
+#register2 h1 {
+  font-size: 50px;
+  margin-top: 80;
+}
+
+.forgot {
+  margin-top: 10px;
+}
+.forgot {
+  border: none;
+  background-color: #f0e9e2;
+}
+.newact {
+  border-width: 1px;
+  background-color: #faf3eb;
+}
+
+.issues {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.issue-btn {
+  width: 250px;
+  height: 175px;
+  margin: 25px;
+  /* padding: 40px 70px; */
+  box-sizing: border-box;
+  font-size: 35px;
+  border: none;
+  border-radius: 25px;
+  background-color: #d9d9d9;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: regular;
+}
+
+.of {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  /* margin: 80px; */
+  /* height: 80px; */
+}
+
+.issue-h1 {
+  font-size: 50px;
+  /* margin-left: 200px; */
+}
+
+.issue-flex {
+  display: flex;
+  flex-direction: row;
+  /* background-color: orange; */
+  gap: 60%;
+  justify-content: center;
+}
+
+h4 {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: regular;
+}
+
+.of h4 {
+  background-color: #ffa757;
+  padding: 10px 30px;
+  border-radius: 25px;
+}
+
+.photos {
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.photo-input {
+  background-color: #d9d9d9;
+  border-radius: 25px;
+}
+
+.big-photo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* align-content: center; */
+
+  width: 600px;
+  height: 500px;
+}
+
+.big-photo h4 {
+    align-self: center;
+    margin: 0;
+    margin-top: 10px;
+}
+
+.big-photo button {
+  height: 50px;
+  width: 150px;
+  align-self: center;
+  background-color: #FFFFFF;
+  border: none;
+  border-radius: 15px;
+  /* margin: 70px; */
+}
+
+.small-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.small-photo {
+  width: 700px;
+  height: 50%;
+}
+
+.next {
+    margin-top: px;
+    background-color: #DCF42C;
+    border: none;
+    border-radius: 100px;
+    padding: 15px 120px;
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-style: semibold;
+  font-size: 20px;
+    align-self: center;
+}
