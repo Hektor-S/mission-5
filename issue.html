@@ -4,46 +4,121 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>issues</title>
+    <script src="script.js" defer></script>
     <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
     <header class="header-flex">
       <div id="flex-header">
-          <div id="colour1"></div>
-          <div id="flex-colours">
-            <div id="colour2"></div>
-            <div id="colour3"></div>
+        <div id="colour1"></div>
+        <div id="flex-colours">
+          <div id="colour2"></div>
+          <div id="colour3"></div>
+        </div>
+      </div>
+      <!-- <div id="flex-header2">
+        <div id="colour4"></div>
+        <div id="colour5"></div>
+      </div> -->
+    </header>
+    <main id="main">
+      <div class="issue-flex">
+        <h1 class="formH1">Select your issue</h1>
+        <div class="of"><h4>1 of 5</h4></div>
+      </div>
+      <form action="location.html">
+        <input type="hidden" name="issue" id="issueValue" />
+        <div id="errorDiv">
+          <p id="errorP">Please Select an issue before continuing.</p>
+
+          <!-- Issue buttons -->
+          <!-- used ai to swap br to span -->
+          <div class="issues">
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              aria-label="Report Potholes issue"
+            >
+              <span>🕳️</span>
+              <span>Potholes</span>
+            </button>
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              aria-label="Report Street Lights issue"
+            >
+              <span>🚥</span>
+              <span>Street Lights</span>
+            </button>
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              aria-label="Report Full bin issue"
+            >
+              <span>🚮</span>
+              <span>Full bin</span>
+            </button>
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              aria-label="Report Trolley issue"
+            >
+              <span>🛒</span>
+              <span>Trolley</span>
+            </button>
+          </div>
+          <div class="issues">
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              aria-label="Report Graffiti issue"
+            >
+              <span>🖌️️</span>
+              <span>Graffiti</span>
+            </button>
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              aria-label="Report Rubbish issue"
+            >
+              <span>🗑️</span>
+              <span>Rubbish</span>
+            </button>
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              aria-label="Report Fallen Tree issue"
+            >
+              <span>🌳</span>
+              <span>Fallen Tree</span>
+            </button>
+            <button
+              type="button"
+              class="issue-btn allBtn"
+              id="issue"
+              aria-label="Report Other issue"
+            >
+              <span>⚙️️</span>
+              <span>Other</span>
+            </button>
           </div>
         </div>
-        <div id="flex-header2">
-          <div id="colour4"></div>
-          <div id="colour5"></div>
+        <input
+          type="text"
+          id="otherInput"
+          placeholder="Describe your issue..."
+        />
+        <div class="photosBtn">
+          <button type="submit" class="next">Next</button>
         </div>
-    </header>
-    <div class="issue-flex">
-        <h1 class="issue-h1">Select your issue</h1>
-        <div class="of"><h4>1 of 5</h4></div>
-    </div>
-        <div class="issues">
-            <button class="issue-btn">🕳️<br>Potholes</button>
-            <button class="issue-btn">🚥<br>Street Lights</button>
-            <button class="issue-btn">🚮<br>Full bin</button>
-            <button class="issue-btn">🛒<br>Trolley</button>
-        </div>
-        <div class="issues">
-            <button class="issue-btn">🖌️️<br>Graffiti</button>
-            <button class="issue-btn">🗑️<br>Rubbish</button>
-            <button class="issue-btn">🌳<br>Fallen Tree</button>
-            <button class="issue-btn">⚙️️<br>Other</button>
-        </div>
-         <div class="photos">
-
-        <a href="photos.html"><button class="next">Next</button></a>
-    </div>
+      </form>
+    </main>
   </body>
 </html>
- 

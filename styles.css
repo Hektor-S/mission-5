@@ -1,3 +1,20 @@
+/* General Styles */
+/* Accessibility: Skip to main content link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
 html {
   background-color: #faf3eb;
 }
@@ -5,18 +22,98 @@ html {
 .others {
   background-color: #f7e9da;
 }
+
 body {
   margin: 0;
 }
 
+h1 {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: medium;
+  font-size: 70px;
+}
+
+h2 {
+  font-family: "Montserrat";
+  font-weight: 300;
+  font-style: small;
+  font-size: 30px;
+}
+
+h3 {
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-style: bold;
+  font-size: 30px;
+}
+
+p {
+  color: gray;
+  font-family: "Montserrat";
+  font-weight: 300;
+  font-style: small;
+  font-size: 13px;
+}
+
+h4 {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: regular;
+}
+
+h5 {
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-style: semibold;
+}
+
+h6 {
+  font-family: "Montserrat";
+  font-weight: 800;
+  font-style: extrabold;
+}
+
+input {
+  background-color: #7e342517;
+  color: #2e18149e;
+  border: none;
+  padding: 14px 14px 14px 14px;
+  margin-bottom: 15px;
+  border-radius: 16px;
+}
+
+/* Accessibility: Focus styles for interactive elements */
+button:focus,
+input:focus,
+a:focus {
+  outline: 3px solid #ffa757;
+  outline-offset: 2px;
+}
+
+/* Accessibility: Label styles */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2e1814;
+}
+
+/* Accessibility: Form field styling for better contrast */
+input::placeholder {
+  color: #7e3425;
+  opacity: 0.7;
+}
+
+/* Index Page Styles */
 #flex-header {
   display: flex;
   height: 100px;
 }
 
 #welcome {
-    margin-top: 350px;
-    margin-left: 160px;
+  margin-top: 220px;
+  margin-left: 160px;
 }
 
 #flex-header2 {
@@ -29,6 +126,7 @@ body {
   width: 60%;
   height: 100%;
 }
+
 #flex-colours {
   display: flex;
   flex-direction: column;
@@ -58,27 +156,6 @@ body {
   background-color: #39ba39;
   width: 100%;
   height: 50px;
-}
-
-h1 {
-  font-family: "Montserrat";
-  font-weight: 500;
-  font-style: medium;
-  font-size: 70px;
-}
-
-h2 {
-  font-family: "Montserrat";
-  font-weight: 300;
-  font-style: small;
-  font-size: 30px;
-}
-
-h3 {
-  font-family: "Montserrat";
-  font-weight: 700;
-  font-style: bold;
-  font-size: 30px;
 }
 
 .header-flex #welcome {
@@ -126,10 +203,21 @@ h3 {
   background-color: rgba(206, 223, 80, 0.644);
 }
 
+#button1:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
 #button2:hover {
   background-color: #ffa857b2;
 }
 
+#button2:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+/* Register/Login Page Styles */
 #register-box {
   margin-top: 15px;
   display: flex;
@@ -162,7 +250,6 @@ h3 {
   align-self: center;
   margin-bottom: 10px;
   font-size: 17px;
-
   border-radius: 28px;
 }
 
@@ -183,15 +270,6 @@ h3 {
   border: none;
 }
 
-input {
-  background-color: #7e342517;
-  color: #2e18149e;
-  border: none;
-  padding: 14px 14px 14px 14px;
-  margin-bottom: 15px;
-  border-radius: 16px;
-}
-
 .signupbtn {
   background-color: #ffa757;
   border: none;
@@ -200,14 +278,6 @@ input {
 
 .long-button {
   width: 372px;
-}
-
-p {
-  color: gray;
-  font-family: "Montserrat";
-  font-weight: 300;
-  font-style: small;
-  font-size: 13px;
 }
 
 #register2 {
@@ -232,15 +302,18 @@ p {
 .forgot {
   margin-top: 10px;
 }
+
 .forgot {
   border: none;
   background-color: #f0e9e2;
 }
+
 .newact {
   border-width: 1px;
   background-color: #faf3eb;
 }
 
+/* Issue Page Styles */
 .issues {
   display: flex;
   justify-content: center;
@@ -254,12 +327,43 @@ p {
   /* padding: 40px 70px; */
   box-sizing: border-box;
   font-size: 35px;
-  border: none;
   border-radius: 25px;
   background-color: #d9d9d9;
   font-family: "Montserrat";
   font-weight: 400;
   font-style: regular;
+}
+
+.issue-btn:hover {
+  background-color: #cfcece;
+}
+
+.issue-btn:active {
+  background-color: #dad8d8;
+  border-color: #3cd83c;
+  border-style: double;
+}
+
+.allBtn {
+  border: 2px solid #ccc;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.allBtn:focus {
+  outline: 3px solid #3cd83c;
+  outline-offset: 2px;
+}
+
+.selected {
+  border: 2px solid #3cd83c;
+}
+
+#otherInput {
+  display: none;
+  margin-bottom: 25px;
+  justify-self: center;
+  width: 1150px;
 }
 
 .of {
@@ -270,7 +374,7 @@ p {
   /* height: 80px; */
 }
 
-.issue-h1 {
+.formH1 {
   font-size: 50px;
   /* margin-left: 200px; */
 }
@@ -279,14 +383,8 @@ p {
   display: flex;
   flex-direction: row;
   /* background-color: orange; */
-  gap: 60%;
+  gap: 50%;
   justify-content: center;
-}
-
-h4 {
-  font-family: "Montserrat";
-  font-weight: 400;
-  font-style: regular;
 }
 
 .of h4 {
@@ -295,7 +393,22 @@ h4 {
   border-radius: 25px;
 }
 
-.photos {
+#errorDiv {
+  border: none;
+  border-radius: 25px;
+  width: 90%;
+  justify-self: center;
+  margin-bottom: 25px;
+}
+
+#errorP {
+  display: none;
+  color: red;
+  margin-left: 5%;
+}
+
+/* Photos Page Styles */
+.photosBtn {
   /* background-color: red; */
   display: flex;
   justify-content: center;
@@ -313,22 +426,21 @@ h4 {
   flex-direction: column;
   justify-content: center;
   /* align-content: center; */
-
   width: 600px;
   height: 500px;
 }
 
 .big-photo h4 {
-    align-self: center;
-    margin: 0;
-    margin-top: 10px;
+  align-self: center;
+  margin: 0;
+  margin-top: 10px;
 }
 
 .big-photo button {
   height: 50px;
   width: 150px;
   align-self: center;
-  background-color: #FFFFFF;
+  background-color: #ffffff;
   border: none;
   border-radius: 15px;
   /* margin: 70px; */
@@ -346,14 +458,262 @@ h4 {
 }
 
 .next {
-    margin-top: px;
-    background-color: #DCF42C;
-    border: none;
-    border-radius: 100px;
-    padding: 15px 120px;
+  margin-top: px;
+  background-color: #dcf42c;
+  border: none;
+  border-radius: 100px;
+  padding: 15px 120px;
   font-family: "Montserrat";
   font-weight: 600;
   font-style: semibold;
   font-size: 20px;
-    align-self: center;
+  align-self: center;
+}
+
+.next:hover {
+  background-color: #b1c246;
+}
+
+.next:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+.next:active {
+  background-color: #dcf42c;
+}
+
+/* Location Page Styles */
+/* geolocation */
+#map {
+  height: 400px;
+  width: 90%;
+
+  justify-self: center;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.locationFlex {
+  display: flex;
+  justify-self: center;
+  width: 90%;
+  flex-direction: row;
+  /* justify-content: center; */
+}
+
+#locationDisplay {
+  justify-self: left;
+  field-sizing: content;
+  min-width: 5ch;
+  margin: 0;
+  /* margin-left: 95px; */
+}
+
+#landmarks {
+  width: 88.5%;
+  margin: 0.5% 5%;
+  margin-bottom: 2%;
+}
+
+/* Contact Page Styles */
+.contactFlex {
+  display: flex;
+  justify-content: center;
+  /* align-content: center; */
+  align-items: center;
+  height: 500px;
+  /* gap: 2%; */
+}
+
+.contactBtn {
+  width: 20%;
+  height: 90%;
+  margin: 25px;
+  /* padding: 40px 70px; */
+  box-sizing: border-box;
+  font-size: 35px;
+  border-radius: 25px;
+  background-color: #d9d9d9;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: regular;
+  border: none;
+}
+
+.contactFlex h2 {
+  field-sizing: content;
+  height: 75px;
+  font-size: 75px;
+}
+
+.details {
+  background-color: #ffa757;
+}
+
+.anon {
+  background-color: #7c39ba;
+}
+
+.details:hover {
+  background-color: #865221;
+  color: white;
+}
+
+.anon:hover {
+  background-color: #582885;
+  color: white;
+}
+
+.details:active {
+  background-color: #ffa757;
+}
+
+.details:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+.anon:active {
+  background-color: #7c39ba;
+}
+
+.anon:focus {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Summary Page Styles */
+/* summary */
+.sumDiv1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 5%;
+}
+
+.sumDiv2 {
+  display: flex;
+  flex-direction: column;
+  width: 35%;
+  gap: 10%;
+}
+
+.sumDiv3 {
+  display: flex;
+  flex-direction: column;
+  padding: 5%;
+  background-color: #ffa757;
+  border-radius: 25px;
+  align-items: left;
+}
+
+.sumDiv3 h1 {
+  font-size: 250%;
+  margin: 0;
+}
+
+.sumDiv3 h4 {
+  font-size: 150%;
+  margin: 0;
+  margin-top: 3%;
+}
+
+.sumForm {
+  margin-top: 90px;
+}
+
+#summaryMap {
+  height: 100px;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.photos-flex {
+  display: flex;
+  gap: 15px;
+  padding: 10px;
+}
+
+.photos-flex div {
+  background-color: #d9d9d9;
+  border-radius: 25px;
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+}
+
+/* modal */
+/* The Modal (background) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0, 0, 0);
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Modal Content/Box */
+.modal-content {
+  background-color: #faf3eb;
+  margin: 2% auto; /* 15% from the top and centered */
+  padding: 20px;
+  /* border: 1px solid #888; */
+  width: 20%; /* Could be more or less, depending on screen size */
+  text-align: center;
+}
+
+.modal-title {
+  font-size: 100px;
+  margin: 0;
+  margin-top: 30px;
+}
+
+.modal-subtitle {
+  font-size: 32px;
+  margin: 0;
+  margin-top: 40px;
+}
+
+.modal-description {
+  font-size: 24px;
+}
+
+.modal-section {
+  background-color: #ffa757d1;
+  border-color: #f8841b;
+  border-width: 3px;
+  border-style: solid;
+  border-radius: 16px;
+  padding: 3px;
+}
+
+.modal-section-title {
+  font-size: 12px;
+  margin: 0;
+  margin-top: 10px;
+}
+
+.modal-section-subtitle {
+  font-size: 32px;
+  margin: 30px;
+}
+
+/* .modal-extra {
+}
+
+.modal-form {
+} */
+
+.modal-button {
+  margin: 40px;
 }

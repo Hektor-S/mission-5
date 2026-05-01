@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="header-flex">
+      <div id="flex-header">
+        <div id="colour1"></div>
+        <div id="flex-colours">
+          <div id="colour2"></div>
+          <div id="colour3"></div>
+        </div>
+      </div>
+      <!-- <div id="flex-header2">
+          <div id="colour4"></div>
+          <div id="colour5"></div>
+        </div> -->
+    </header>
+    <main id="main">
+      <div class="issue-flex">
+        <h1 class="formH1">How should we contact you?</h1>
+        <div class="of"><h4>4 of 5</h4></div>
+      </div>
+      <div class="contactFlex">
+        <button
+          type="button"
+          class="contactBtn details"
+          onclick="
+            localStorage.setItem('contactChoice', 'details');
+            window.location.href = 'summary.html';
+          "
+        >
+          👤 <br />Use my contact details.
+        </button>
+        <h2>or</h2>
+        <button
+          type="button"
+          class="contactBtn anon"
+          onclick="
+            localStorage.setItem('contactChoice', 'anonymous');
+            window.location.href = 'summary.html';
+          "
+        >
+          🥷 <br />I want to remain anonymous.
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
