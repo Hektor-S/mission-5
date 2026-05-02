@@ -3,6 +3,10 @@ document.addEventListener("DOMContentLoaded", function () {
   const otherBtn = document.getElementById("issue");
   const otherInput = document.getElementById("otherInput");
   const buttons = document.getElementsByClassName("allBtn");
+  const form = document.querySelector("form");
+  const errorDiv = document.querySelector("#errorDiv");
+  const errorP = document.querySelector("#errorP");
+  let selectedIssue = 0;
 
   if (otherBtn) {
     otherBtn.addEventListener("click", function () {
@@ -16,7 +20,6 @@ document.addEventListener("DOMContentLoaded", function () {
         otherInput.style.display = "none";
       }
     });
-    let selectedIssue = 0;
 
     for (let btn of buttons) {
       btn.addEventListener("click", function () {
@@ -43,10 +46,6 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     }
   }
-
-  const form = document.querySelector("form");
-  const errorDiv = document.querySelector("#errorDiv");
-  const errorP = document.querySelector("#errorP");
 
   form.addEventListener("submit", function (e) {
     if (!selectedIssue) {
@@ -130,7 +129,7 @@ const form = document.querySelector("form");
 form.addEventListener("submit", function () {
   const locationText = document.getElementById("locationDisplay").value;
 
-  localStorage.setItem("locationText", locationText);
+  localStorage.setItem("locationText", locationText);1
 });
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -191,6 +190,7 @@ document.addEventListener("DOMContentLoaded", function() {
     modalButton.addEventListener("click", function() {
       const ref = generateReference();
       modalSection.innerText = ref;
+      localStorage.removeItem('selectedIssue');
     });
   }
 

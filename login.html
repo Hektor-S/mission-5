@@ -34,32 +34,48 @@
       <div id="register-box">
         <div id="register2">
           <h1>Welcome Back!</h1>
-          <button class="register-button facebook">
+          <button
+            class="register-button facebook"
+            aria-label="Sign in with Facebook"
+          >
             Sign in with Facebook
           </button>
-          <button class="register-button google">Sign in with Google</button>
-          <button class="register-button apple">Sign in with Apple</button>
+          <button
+            class="register-button google"
+            aria-label="Sign in with Google"
+          >
+            Sign in with Google
+          </button>
+          <button class="register-button apple" aria-label="Sign in with Apple">
+            Sign in with Apple
+          </button>
           <form action="issue.html" class="signup-form">
-              <h3>Login</h3>
-              <input
+            <h3>Login</h3>
+            <input
               class="long-button"
               type="email"
               placeholder="Email Address"
+              aria-label="Email Address"
               required
-              />
-              <br />
-              <input
+            />
+            <br />
+            <input
               class="long-button"
               type="password"
               placeholder="Password"
+              aria-label="Password"
               required
-              />
-              <br />
-              
-              <button type="submit" class="signupbtn register-button">Sign in</button>
-            </form>
-            <button class="register-button forgot">Forgot password?</button>
-            <a href="register.html"><button class="register-button newact">Create Account</button></a>
+            />
+            <br />
+
+            <button type="submit" class="signupbtn register-button">
+              Sign in
+            </button>
+          </form>
+          <button class="register-button forgot">Forgot password?</button>
+          <a href="register.html"
+            ><button class="register-button newact">Create Account</button></a
+          >
           <div></div>
         </div>
       </div>

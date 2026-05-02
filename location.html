@@ -36,24 +36,30 @@
         <div class="of"><h4>2 of 5</h4></div>
       </div>
       <div class="locationFlex">
-        <input
-          type="text"
+        <textarea
           id="locationDisplay"
           placeholder="Selected location"
+          aria-label="Selected location"
           readonly
-        />
+        ></textarea>
       </div>
-      <div id="map"></div>
+      <div id="map" aria-label="Map for selecting issue location"></div>
       <input
         type="text"
         placeholder="Landmarks, signs, sights?"
         id="landmarks"
+        aria-label="Landmarks, signs, sights"
       />
-      <input type="hidden" id="lat" name="lat" />
-      <input type="hidden" id="lon" name="lon" />
-      <form action="photos.html">
+      <form action="index.html">
+        <input type="hidden" id="lat" name="lat" />
+        <input type="hidden" id="lon" name="lon" />
         <div class="photosBtn">
-          <button type="submit" class="next">Next</button>
+          <a
+            href="photos.html"
+            class="next"
+            style="display: inline-block; text-decoration: none"
+            >Next</a
+          >
         </div>
       </form>
     </main>

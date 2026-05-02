@@ -36,6 +36,7 @@
         <button
           type="button"
           class="contactBtn details"
+          aria-label="Use my contact details"
           onclick="
             localStorage.setItem('contactChoice', 'details');
             window.location.href = 'summary.html';
@@ -47,6 +48,7 @@
         <button
           type="button"
           class="contactBtn anon"
+          aria-label="Remain anonymous"
           onclick="
             localStorage.setItem('contactChoice', 'anonymous');
             window.location.href = 'summary.html';
